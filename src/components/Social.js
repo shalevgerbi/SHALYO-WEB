@@ -5,8 +5,9 @@ export default function Social(){
     instagram: 'https://www.instagram.com/shalyo_music',
     facebook: 'https://www.facebook.com/ShalyoMusic',
     soundcloud: 'https://soundcloud.com/shalyo-music',
-    spotify: 'https://open.spotify.com/artist/your_artist_id',
-    youtube: 'https://www.youtube.com/channel/your_channel',
+    spotify: 'https://open.spotify.com/artist/5unBdfInHHWSnECaXfVuJL?si=3qma8bvbTDKtNEuiwNvSLw',
+    appleMusic: 'https://music.apple.com/us/artist/shalyo/6782250537',
+    youtube: 'https://www.youtube.com/@Shalyo-music?sub_confirmation=1',
     bandcamp: 'https://shalyo.bandcamp.com/',
     email: 'mailto:contact@shalyo.com',
   }

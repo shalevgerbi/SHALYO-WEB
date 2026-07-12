@@ -37,7 +37,6 @@ export default function Videos(){
   return (
     <section id="videos">
       <h2>Videos / Instagram</h2>
-      <p className="muted">Swipe through Instagram posts and videos.</p>
       <div className="track-meta">
         <div>
           <h3>{post.title}</h3>

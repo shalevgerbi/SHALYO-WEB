@@ -15,7 +15,7 @@ const tracks = [
     {
         title: "Example MP3 Track",
         type: "audio",
-        audioSrc: "/assets/example.mp3",
+        audioSrc: "public/assets/example.mp3",
         description: "Use this slot for an MP3 preview or replace it with a Spotify/YouTube embed.",
     },
 ]

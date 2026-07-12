@@ -17,7 +17,7 @@ export default function Home(){
       <main className="container">
         <Tracks />
         <Bio />
-        <Gigs />
+        {/* <Gigs /> */}
         <Videos />
         <Social />
       </main>
