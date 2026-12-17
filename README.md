@@ -1,25 +1,34 @@
-# SHALYO — Artist Profile (static)
+# SHALYO - Artist Website
 
-This is a minimal static site scaffold for the SHALYO psytrance artist profile. It contains sections for Tracks, Bio, Upcoming Gigs, Instagram videos, and social links.
+Official website for SHALYO, the psytrance project of Shalev Gerbi - https://shalyo.com
 
-Getting started (Next.js)
+Next.js (pages router) single-page artist site: featured release with countdown,
+live dates, tracks, bio, Instagram videos, and social / booking links.
 
-1. Install dependencies and run the dev server:
+## Run locally
 
 ```bash
-cd d:\Shalyo\SHALYO-WEB
 npm install
 npm run dev
 ```
 
-2. Open http://localhost:3000
+Open http://localhost:3000
 
-Where to replace content
-- Tracks: update `src/components/Tracks.js` with your SoundCloud/Spotify embed URLs or point audio sources to `public/assets/`.
-- Bio: edit the content in `src/components/Bio.js`.
-- Gigs: update `src/components/Gigs.js`.
-- Instagram: replace `POST_ID` in `src/components/Videos.js` or paste full embed HTML.
+## Build
 
-Notes
-- Instagram embed: the app loads the Instagram embed script client-side. Instagram embeds must be public to display correctly.
-- The project is a minimal Next.js scaffold — extend components or convert to MDX/pages as needed.
+```bash
+npm run build
+npm start
+```
+
+## Where to edit content
+
+- Release and countdown: `src/components/FeaturedRelease.js`
+- Live dates: `src/components/Live.js`
+- Tracks: `src/components/Tracks.js`
+- Bio: `src/components/Bio.js`
+- Instagram videos: `src/components/Videos.js`
+- Social and booking links: `src/components/Social.js`
+- Hero, nav and footer: `src/components/Layout.js`
+- Styles: `styles/globals.css`
+- Images: `public/assets/` (logo, background, Melting Point cover)
