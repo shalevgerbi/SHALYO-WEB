@@ -20,7 +20,7 @@ export default function Social() {
       <p className="muted">Follow and stream SHALYO on your favorite platforms. For bookings, email <a href="mailto:contact@shalyo.com">contact@shalyo.com</a> or message <a href="https://www.instagram.com/shalyo_music" target="_blank" rel="noopener noreferrer">@shalyo_music</a> on Instagram.</p>
       <SocialIcons links={links} />
       <div className="follow-grid">
-        <iframe title="Follow SHALYO on Spotify" src="https://open.spotify.com/follow/1/?uri=spotify:artist:5unBdfInHHWSnECaXfVuJL&size=detail&theme=dark" width="300" height="56" scrolling="no" frameBorder="0" loading="lazy" />
+        <a className="follow-btn follow-spotify" href={links.spotify} target="_blank" rel="noopener noreferrer">Follow on Spotify</a>
         <iframe title="Follow SHALYO on SoundCloud" src="https://w.soundcloud.com/follow/?url=https%3A//api.soundcloud.com/users/1591670850&show_artwork=false" width="150" height="33" scrolling="no" frameBorder="no" loading="lazy" />
         <a className="follow-btn follow-instagram" href={links.instagram} target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
         <a className="follow-btn follow-facebook" href={links.facebook} target="_blank" rel="noopener noreferrer">Follow on Facebook</a>
