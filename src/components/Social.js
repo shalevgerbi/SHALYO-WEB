@@ -21,7 +21,7 @@ export default function Social() {
       <SocialIcons links={links} />
       <div className="follow-grid">
         <a className="follow-btn follow-spotify" href={links.spotify} target="_blank" rel="noopener noreferrer">Follow on Spotify</a>
-        <iframe title="Follow SHALYO on SoundCloud" src="https://w.soundcloud.com/follow/?url=https%3A//api.soundcloud.com/users/1591670850&show_artwork=false" width="150" height="33" scrolling="no" frameBorder="no" loading="lazy" />
+        <a className="follow-btn follow-soundcloud" href={links.soundcloud} target="_blank" rel="noopener noreferrer">Follow on SoundCloud</a>
         <a className="follow-btn follow-instagram" href={links.instagram} target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
         <a className="follow-btn follow-facebook" href={links.facebook} target="_blank" rel="noopener noreferrer">Follow on Facebook</a>
         <a className="follow-btn follow-youtube" href={links.youtube} target="_blank" rel="noopener noreferrer">Subscribe on YouTube</a>
