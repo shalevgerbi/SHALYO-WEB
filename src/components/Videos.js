@@ -1,10 +1,14 @@
 import { useState, useEffect } from 'react'
 import InstagramEmbed from './Components/InstagramEmbed'
 
+// Latest @shalyo_music posts. Refreshed weekly by Muse - do not edit by hand.
 const posts = [
-  { title: 'SHALYO White Noise', permalink: 'https://www.instagram.com/reel/DZsRG__CMNy/?utm_source=ig_embed&utm_campaign=loading' },
-  { title: 'SHALYO Black Hole Teaser', permalink: 'https://www.instagram.com/reel/DZ7t56xNrsJ/?utm_source=ig_embed&utm_campaign=loading' },
-  { title: 'SHALYO Black Hole', permalink: 'https://www.instagram.com/p/Dak771oAEbB/?utm_source=ig_embed&utm_campaign=loading' },
+  { title: 'Talking with aliens', permalink: 'https://www.instagram.com/reel/Df2P6ejA8cz/?utm_source=ig_embed&utm_campaign=loading' },
+  { title: 'Tip that makes order', permalink: 'https://www.instagram.com/reel/De9qSf6Aze9/?utm_source=ig_embed&utm_campaign=loading' },
+  { title: 'Unusual EP - out now', permalink: 'https://www.instagram.com/p/DcWYOyfAQ-O/?utm_source=ig_embed&utm_campaign=loading' },
+  { title: 'Weekend of music', permalink: 'https://www.instagram.com/reel/Db0ug-cAglb/?utm_source=ig_embed&utm_campaign=loading' },
+  { title: 'Black Hole - out now', permalink: 'https://www.instagram.com/p/Dak771oAEbB/?utm_source=ig_embed&utm_campaign=loading' },
+  { title: 'The loop in my head', permalink: 'https://www.instagram.com/reel/DaA0BOSNen8/?utm_source=ig_embed&utm_campaign=loading' },
 ]
 
 export default function Videos() {
