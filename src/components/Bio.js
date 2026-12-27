@@ -11,8 +11,8 @@ export default function Bio() {
         underground - welcome to the sound of SHALYO.
       </p>
       <p className="muted">
-        New single Melting Point is out January 7, 2027, with a 1 hour 45
-        minute live set following on January 15, 2027.
+        New single Melting Point is out January 22, 2027. Catch a 1 hour 45
+        minute live set on January 15, 2027.
       </p>
     </section>
   )

@@ -23,9 +23,9 @@ export default function Layout({ children }) {
           <Image width={3000} height={600} src="/assets/logo.png" alt="SHALYO" className="logo" priority sizes="(max-width: 720px) 90vw, 640px" />
           <h1 className="visually-hidden">SHALYO - Psytrance Artist</h1>
           <p className="tag">Psytrance producer and live DJ</p>
-          <p className="hero-sub">New single <strong>Melting Point</strong> out 07.01.2027 - pre-save now.</p>
+          <p className="hero-sub">New single <strong>Melting Point</strong> out 22.01.2027 - listen now on Bandcamp.</p>
           <div className="cta-row cta-center">
-            <a className="btn btn-primary" href="https://too.fm/shalyo-melting-point" target="_blank" rel="noopener noreferrer">Pre-save Melting Point</a>
+            <a className="btn btn-primary" href="https://shalyo.bandcamp.com/track/melting-point" target="_blank" rel="noopener noreferrer">Listen on Bandcamp</a>
             <a className="btn btn-ghost" href="https://soundcloud.com/shalyo-music" target="_blank" rel="noopener noreferrer">Listen</a>
             <a className="btn btn-ghost" href="mailto:contact@shalyo.com?subject=Booking%20SHALYO">Book SHALYO</a>
           </div>

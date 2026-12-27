@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
 
-const RELEASE_DATE = new Date('2027-01-07T00:00:00+02:00')
+const RELEASE_DATE = new Date('2027-01-22T00:00:00+02:00')
 
 function getTimeLeft() {
   const diff = RELEASE_DATE.getTime() - Date.now()
@@ -25,7 +25,7 @@ export default function FeaturedRelease() {
 
   return (
     <section id="release" aria-labelledby="release-heading">
-      <p className="eyebrow">New single - out 07.01.2027</p>
+      <p className="eyebrow">New single - out 22.01.2027</p>
       <h2 id="release-heading">Melting Point</h2>
       <div className="release-grid">
         <div className="release-art">
@@ -40,8 +40,7 @@ export default function FeaturedRelease() {
         <div className="release-copy">
           <p>
             The new SHALYO single <strong>Melting Point</strong> drops on
-            January 7, 2027. Pre-save it now so it lands in your library the
-            moment it is out.
+            January 22, 2027. Listen to the full track now on Bandcamp.
           </p>
           {timeLeft ? (
             <div className="countdown" role="timer" aria-label="Countdown to the Melting Point release">
@@ -61,8 +60,8 @@ export default function FeaturedRelease() {
             <p className="muted">Melting Point is out now - go listen.</p>
           )}
           <div className="cta-row">
-            <a className="btn btn-primary" href="https://too.fm/shalyo-melting-point" target="_blank" rel="noopener noreferrer">
-              Pre-save Melting Point
+            <a className="btn btn-primary" href="https://shalyo.bandcamp.com/track/melting-point" target="_blank" rel="noopener noreferrer">
+              Listen on Bandcamp
             </a>
             <a className="btn btn-ghost" href="https://soundcloud.com/shalyo-music" target="_blank" rel="noopener noreferrer">
               Listen on SoundCloud

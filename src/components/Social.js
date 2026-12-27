@@ -21,7 +21,7 @@ export default function Social() {
       <SocialIcons links={links} />
       <div className="cta-row cta-center">
         <a className="btn btn-primary" href="mailto:contact@shalyo.com?subject=Booking%20SHALYO">Book SHALYO</a>
-        <a className="btn btn-ghost" href="https://too.fm/shalyo-melting-point" target="_blank" rel="noopener noreferrer">Pre-save Melting Point</a>
+        <a className="btn btn-ghost" href="https://shalyo.bandcamp.com/track/melting-point" target="_blank" rel="noopener noreferrer">Melting Point on Bandcamp</a>
       </div>
     </section>
   )

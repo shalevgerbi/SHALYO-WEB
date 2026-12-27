@@ -8,7 +8,7 @@ import Videos from '../src/components/Videos'
 import Social from '../src/components/Social'
 
 const title = 'SHALYO - Psytrance Artist'
-const description = 'SHALYO is the psytrance project of Shalev Gerbi. New single Melting Point out January 7, 2027 - pre-save now. Live set January 15, 2027. Listen, follow and book SHALYO.'
+const description = 'SHALYO is the psytrance project of Shalev Gerbi. New single Melting Point out January 22, 2027 - listen now on Bandcamp. Live set January 15, 2027. Listen, follow and book SHALYO.'
 const url = 'https://shalyo.com'
 const image = 'https://shalyo.com/assets/melting-point-cover.jpg'
 
