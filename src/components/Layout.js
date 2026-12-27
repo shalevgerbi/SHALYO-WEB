@@ -25,8 +25,8 @@ export default function Layout({ children }) {
           <p className="tag">Psytrance producer and live DJ</p>
           <p className="hero-sub">New single <strong>Melting Point</strong> out 22.01.2027 - listen now on Bandcamp.</p>
           <div className="cta-row cta-center">
-            <a className="btn btn-primary" href="https://shalyo.bandcamp.com/track/melting-point" target="_blank" rel="noopener noreferrer">Listen on Bandcamp</a>
-            <a className="btn btn-ghost" href="https://soundcloud.com/shalyo-music" target="_blank" rel="noopener noreferrer">Listen</a>
+            <a className="btn btn-primary" href="https://shalyo.bandcamp.com/track/melting-point" target="_blank" rel="noopener noreferrer">Listen to Melting Point</a>
+            <a className="btn btn-ghost" href="https://soundcloud.com/shalyo-music" target="_blank" rel="noopener noreferrer">Listen on SoundCloud</a>
             <a className="btn btn-ghost" href="mailto:contact@shalyo.com?subject=Booking%20SHALYO">Book SHALYO</a>
           </div>
           <div className="hero-social"><SocialIcons /></div>
