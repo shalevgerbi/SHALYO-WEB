@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
 
-const RELEASE_DATE = new Date('2027-01-22T00:00:00+02:00')
+const RELEASE_DATE = new Date('2027-01-21T00:00:00+02:00')
 
 function getTimeLeft() {
   const diff = RELEASE_DATE.getTime() - Date.now()
@@ -25,7 +25,7 @@ export default function FeaturedRelease() {
 
   return (
     <section id="release" aria-labelledby="release-heading">
-      <p className="eyebrow">New single - out 22.01.2027</p>
+      <p className="eyebrow">New single - out 21.01.2027</p>
       <h2 id="release-heading">Melting Point</h2>
       <div className="release-grid">
         <div className="release-art">
@@ -40,7 +40,7 @@ export default function FeaturedRelease() {
         <div className="release-copy">
           <p>
             The new SHALYO single <strong>Melting Point</strong> drops on
-            January 22, 2027. Listen to the full track now on Bandcamp.
+            January 21, 2027. Listen to the full track now on Bandcamp.
           </p>
           {timeLeft ? (
             <div className="countdown" role="timer" aria-label="Countdown to the Melting Point release">
