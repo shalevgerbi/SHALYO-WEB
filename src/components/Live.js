@@ -11,7 +11,7 @@ export default function Live() {
         <div>
           <h3>SHALYO live set - psytrance party</h3>
           <p className="muted">
-            A full 1 hour 45 minute live set on January 15, 2027. More
+            A full two-hour live set on January 15, 2027. More
             details soon on Instagram.
           </p>
           <div className="cta-row">
